@@ -10,3 +10,4 @@ Página web sencilla creada como práctica de control de versiones con **Git** y
 ## Flujo de trabajo
 1. Desarrollo y control de versiones en local con `git add`, `git commit` y `git log`.
 2. Publicación y sincronización con el repositorio remoto en GitHub (`origin/main`).
+3. Próximas mejoras
